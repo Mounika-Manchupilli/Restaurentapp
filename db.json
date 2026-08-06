@@ -111,26 +111,6 @@
         "Hakka Noodles",
         "Ice Cream"
       ]
-    },
-    {
-      "name": "Yumn",
-      "location": "Sheelanagar",
-      "category": "north india",
-      "priceRange": "medium",
-      "cuisine": "sea food",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxDZHfSwrp57B1QFsRkAY7RPvW1CdYiV9JGsumUEcC8w&s=10",
-      "description": "A North Indian restaurant offers rich, aromatic, and hearty dishes centered around dairy, wheat breads, and slow-cooked gravies. Meals feature signature tandoori meats, paneer specialties, and creamy lentil curries flavored with warm spices like garam masala, butter, and Ice-cream.",
-      "openingHours": "9:00AM-12:00PM",
-      "rating": 4.7,
-      "averageCost": 1000,
-      "currency": "INR",
-      "famousFor": "Goan Fish Curry",
-      "contact": "7182930484",
-      "address": "Sheelanagar,Beside KIMS hospital,16/162,Vishakapatnam-50018",
-      "menu": [
-        "Goan Fish Curry (Goa)\nKarimeen Pollichathu (Kerala)\nBombil Fry (Maharashtra/Mumbai)\nChingri Malai Curry (West Bengal)\nChepala Pulusu (Andhra Pradesh)"
-      ],
-      "id": "YLN-xlq9Wdc"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
