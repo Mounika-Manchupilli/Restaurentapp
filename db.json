@@ -1,0 +1,137 @@
+{
+  "users": [
+    {
+      "id": "focVXxIk8IM",
+      "name": "Mounika Manchupiili",
+      "email": "mounikamanchupilli@gmail.com",
+      "password": "Mounika"
+    },
+    {
+      "name": "puji",
+      "email": "pujithapalli3@gmail.com",
+      "password": "puji123",
+      "id": "rn2E7vOpFio"
+    },
+    {
+      "name": "Mounika Manchupiili",
+      "email": "mounikamanchupilli@gmail.com",
+      "password": "mounika",
+      "id": "9p2v1e_qOMo"
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "1",
+      "name": "Spice Garden",
+      "location": "Hyderabad",
+      "category": "South Indian",
+      "priceRange": "Medium",
+      "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4",
+      "description": "Spice Garden is well known for its authentic South Indian dishes and family-friendly atmosphere.",
+      "openingHours": "10:00 AM - 10:00 PM",
+      "rating": 4.7,
+      "averageCost": 600,
+      "cuisine": "Indian",
+      "currency": "INR",
+      "famousFor": "Dosa and Biryani",
+      "contact": "+91-9876543210",
+      "address": "Banjara Hills, Hyderabad",
+      "menu": [
+        "Chicken Biryani",
+        "Masala Dosa",
+        "Paneer Butter Masala",
+        "Gulab Jamun"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Ocean Delight",
+      "location": "Visakhapatnam",
+      "category": "Seafood",
+      "priceRange": "High",
+      "image": "https://images.unsplash.com/photo-1552566626-52f8b828add9",
+      "description": "Ocean Delight offers fresh seafood with a beautiful beach view.",
+      "openingHours": "11:00 AM - 11:00 PM",
+      "rating": 4.8,
+      "averageCost": 1200,
+      "cuisine": "Seafood",
+      "currency": "INR",
+      "famousFor": "Grilled Fish and Prawns",
+      "contact": "+91-9123456780",
+      "address": "Beach Road, Visakhapatnam",
+      "menu": [
+        "Grilled Fish",
+        "Prawn Curry",
+        "Crab Masala",
+        "Fish Fry"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Pizza Hub",
+      "location": "Bengaluru",
+      "category": "Fast Food",
+      "priceRange": "Low",
+      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591",
+      "description": "Pizza Hub serves delicious pizzas, burgers, and other fast-food items.",
+      "openingHours": "09:00 AM - 11:30 PM",
+      "rating": 4.5,
+      "averageCost": 500,
+      "cuisine": "Italian",
+      "currency": "INR",
+      "famousFor": "Cheese Burst Pizza",
+      "contact": "+91-9988776655",
+      "address": "MG Road, Bengaluru",
+      "menu": [
+        "Cheese Burst Pizza",
+        "Veg Burger",
+        "French Fries",
+        "Cold Coffee"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Royal Treat",
+      "location": "Chennai",
+      "category": "Multi Cuisine",
+      "priceRange": "Medium",
+      "image": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5",
+      "description": "Royal Treat offers a wide variety of Indian, Chinese, and Continental dishes.",
+      "openingHours": "10:30 AM - 10:30 PM",
+      "rating": 4.6,
+      "averageCost": 800,
+      "cuisine": "Multi Cuisine",
+      "currency": "INR",
+      "famousFor": "Butter Chicken and Noodles",
+      "contact": "+91-9012345678",
+      "address": "T Nagar, Chennai",
+      "menu": [
+        "Butter Chicken",
+        "Veg Fried Rice",
+        "Hakka Noodles",
+        "Ice Cream"
+      ]
+    },
+    {
+      "name": "Yumn",
+      "location": "Sheelanagar",
+      "category": "north india",
+      "priceRange": "medium",
+      "cuisine": "sea food",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxDZHfSwrp57B1QFsRkAY7RPvW1CdYiV9JGsumUEcC8w&s=10",
+      "description": "A North Indian restaurant offers rich, aromatic, and hearty dishes centered around dairy, wheat breads, and slow-cooked gravies. Meals feature signature tandoori meats, paneer specialties, and creamy lentil curries flavored with warm spices like garam masala, butter, and Ice-cream.",
+      "openingHours": "9:00AM-12:00PM",
+      "rating": 4.7,
+      "averageCost": 1000,
+      "currency": "INR",
+      "famousFor": "Goan Fish Curry",
+      "contact": "7182930484",
+      "address": "Sheelanagar,Beside KIMS hospital,16/162,Vishakapatnam-50018",
+      "menu": [
+        "Goan Fish Curry (Goa)\nKarimeen Pollichathu (Kerala)\nBombil Fry (Maharashtra/Mumbai)\nChingri Malai Curry (West Bengal)\nChepala Pulusu (Andhra Pradesh)"
+      ],
+      "id": "YLN-xlq9Wdc"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
